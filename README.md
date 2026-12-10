@@ -8,4 +8,4 @@ I study Information Science at the University of North Texas. A lot of what I bu
 - **[MedPCT](https://github.com/AAgg08/MedPCT)** combines FAA and OpenStreetMap data to put more than 15,000 U.S. helipads on one map.
 - **[AeroCascade](https://github.com/AAgg08/AeroCascade)** simulates disruptions at a remote tower center so I can see how they affect multiple airports and how quickly traffic recovers.
 
-I’ve also co-authored research on remote tower cybersecurity and presented it at the AIAA Aviation Forum.
+I’ve also authored research on remote tower cybersecurity and presented it at the AIAA Aviation Forum.
